@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Contact form</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+  <form action="" id="Formulario">
+    <h2>Contact Us</h2>
+
+    <div class="form__row">
+      <div class="form__column">
+      <label for="Nombre">First Name *</label>
+      <input type="text" name="Nombre" id="Nombre">
+      <span class="tooltip">This field is required</span>
+    </div>
+
+    <div class="form__column">
+      <label for="Apellido">Last Name *</label>
+      <input type="text" name="Apellido" id="Apellido">
+      <span class="tooltip">This field is required</span>
+    </div>
+    </div>
+    <div class="form__column">
+      <label for="Email">Email Address *</label>
+      <input type="email" name="Email" id="Email">
+      <span class="tooltip">Please enter a valid email address</span>
+    </div>
+    <div class="form__select">
+<p>Query Type *</p>
+      <div class="form__row">
+        <div class="form__select--general">
+          <input type="radio" name="General" id="General">
+        <label for="General">General Enquiry</label>
+      </div>
+      <div class="form__select--support">
+        <input type="radio" name="Soporte" id="Soporte">
+        <label for="Soporte">Support Request</label>
+      </div>
+      </div>
+      <span class="tooltip">Please select a query type</span>
+    </div>
+    <div class="form__column">
+      <label for="Mensaje">Message *</label>
+      <textarea name="Mensaje" id="Mensaje"></textarea>
+      <span class="tooltip">This field is required</span>
+    </div>
+
+    <div class="form__cons">
+      <input type="checkbox" name="Consent" id="Consent">
+      <label for="Consent">I consent to being contacted by the team</label>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+  <!-- To submit this form, please consent to being contacted
+
+  
+
+  Message Sent!
+  Thanks for completing the form. We'll be in touch soon! -->
+
+
+</body>
+
+</html>
