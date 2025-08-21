@@ -20,33 +20,31 @@
 
     <div class="form__row">
       <div class="form__column">
-      <label for="Nombre">First Name *</label>
-      <input type="text" name="Nombre" id="Nombre">
-      <span class="tooltip">This field is required</span>
-    </div>
+        <label for="Nombre">First Name *</label>
+        <input type="text" name="Nombre" id="Nombre" class="error">
+        <span class="tooltip">This field is required</span>
+      </div>
 
-    <div class="form__column">
-      <label for="Apellido">Last Name *</label>
-      <input type="text" name="Apellido" id="Apellido">
-      <span class="tooltip">This field is required</span>
-    </div>
+      <div class="form__column">
+        <label for="Apellido">Last Name *</label>
+        <input type="text" name="Apellido" id="Apellido">
+        <span class="tooltip">This field is required</span>
+      </div>
     </div>
     <div class="form__column">
       <label for="Email">Email Address *</label>
       <input type="email" name="Email" id="Email">
       <span class="tooltip">Please enter a valid email address</span>
     </div>
-    <div class="form__select">
-<p>Query Type *</p>
+    <div class="form__column">
+      <p>Query Type *</p>
       <div class="form__row">
-        <div class="form__select--general">
-          <input type="radio" name="General" id="General">
-        <label for="General">General Enquiry</label>
-      </div>
-      <div class="form__select--support">
-        <input type="radio" name="Soporte" id="Soporte">
-        <label for="Soporte">Support Request</label>
-      </div>
+        <label for="General" class="form__select--type">
+          <input type="radio" name="General" id="General">General
+          Enquiry</label>
+        <label for="Soporte" class="form__select--type">
+          <input type="radio" name="Soporte" id="Soporte">Support
+          Request</label>
       </div>
       <span class="tooltip">Please select a query type</span>
     </div>
@@ -58,18 +56,19 @@
 
     <div class="form__cons">
       <input type="checkbox" name="Consent" id="Consent">
-      <label for="Consent">I consent to being contacted by the team</label>
+      <label for="Consent">I consent to being contacted by the team *</label>
+      <span class="tooltip">To submit this form, please consent to being contacted</span>
     </div>
 
     <button type="submit">Submit</button>
   </form>
-  <!-- To submit this form, please consent to being contacted
 
-  
-
-  Message Sent!
-  Thanks for completing the form. We'll be in touch soon! -->
-
+  <!-- <div id="Alerta">
+    <img src="./assets/images/icon-success-check.svg" alt="">
+    <h3>Message Sent!</h3>
+    <p class="alerta__m"> Thanks for completing the form. We'll be in touch soon!
+    </p>
+  </div> -->
 
 </body>
 

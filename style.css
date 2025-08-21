@@ -1,16 +1,17 @@
-html{
+html {
     font-size: 62.5%;
 }
-*{
+
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-    font-size: 1.8rem;
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.6rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 
-body{
+body {
     display: grid;
     background-color: hsl(148, 38%, 91%);
     width: 100%;
@@ -19,24 +20,117 @@ body{
     align-items: center;
 }
 
-#Formulario{
-    width:55rem;
-    height: 55rem;
+#Formulario {
+    width: 55rem;
+    min-height: 65rem;
     background-color: hsl(0, 0%, 100%);
     display: flex;
     flex-direction: column;
+    padding: 3rem;
+    border-radius: 1.5rem;
 }
 
-.form__row{
+.form__row {
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
 }
 
-.form__column{
+.form__column {
     display: flex;
     flex-direction: column;
+    color: hsl(187, 24%, 22%);
 }
 
-h2{
+h2 {
     font-size: 3rem;
+}
+
+label,
+p {
+    color: hsl(187, 24%, 22%);
+    margin-bottom: 0.5rem;
+    margin-top: 1.5rem;
+}
+input[type="text"],
+input[type="email"],
+.form__select--type,
+textarea {
+    padding: 0.8rem 0.8rem 0.8rem 2.5rem;
+    border-radius: 0.5rem;
+    border: 0.2rem solid hsl(186, 15%, 59%);
+}
+
+input:hover,
+textarea:hover{
+   border: 0.2rem solid hsl(169, 82%, 27%);
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline-color: hsl(169, 82%, 27%);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 1.5rem;
+    accent-color: hsl(169, 82%, 27%);
+    transform: scale(1.4);
+}
+
+label:has(#General:checked),
+label:has(#Soporte:checked)  {
+    background-color: hsl(148, 38%, 91%);
+}
+.form__select--type {
+    cursor: pointer;
+}
+#Nombre,
+#Apellido,
+.form__select--type {
+    width: 24rem;
+}
+
+.form__cons {
+    margin-top: 3rem;
+}
+
+button {
+    width: 100%;
+    background-color: hsl(169, 82%, 27%);
+    color: hsl(0, 0%, 100%);
+    border-radius: 0.5rem;
+    border: none;
+    height: 4.5rem;
+    margin-top: 3rem;
+}
+
+button:hover{
+    background-color: hsl(187, 24%, 22%);
+}
+
+/* Error */
+.error {
+    border: 0.2rem solid hsl(0, 66%, 54%);
+}
+
+.tooltip {
+    display: none;
+    margin-top: 0.5rem;
+    color: hsl(0, 66%, 54%);
+}
+
+/* Mensaje */
+#Alerta{
+    position: absolute;
+    width: 40rem;
+    height: 8rem;
+    background-color: hsl(187, 24%, 22%);
+    top: 3rem;
+}
+
+h3,
+#Alerta p{
+    color: hsl(0, 0%, 100%);
 }
