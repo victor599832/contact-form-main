@@ -21,54 +21,56 @@
     <div class="form__row">
       <div class="form__column">
         <label for="Nombre">First Name *</label>
-        <input type="text" name="Nombre" id="Nombre" class="error">
-        <span class="tooltip">This field is required</span>
+        <input type="text" name="Nombre" id="Nombre" class="campo">
+        <span class="tooltip nombre__error">This field is required</span>
       </div>
 
       <div class="form__column">
         <label for="Apellido">Last Name *</label>
-        <input type="text" name="Apellido" id="Apellido">
-        <span class="tooltip">This field is required</span>
+        <input type="text" name="Apellido" id="Apellido" class="campo">
+        <span class="tooltip apell__error">This field is required</span>
       </div>
     </div>
     <div class="form__column">
       <label for="Email">Email Address *</label>
-      <input type="email" name="Email" id="Email">
-      <span class="tooltip">Please enter a valid email address</span>
+      <input type="text" name="Email" id="Email" class="campo">
+      <span class="tooltip email__error">Please enter a valid email address</span>
     </div>
     <div class="form__column">
-      <p>Query Type *</p>
+      <label>Query Type *</label>
       <div class="form__row">
-        <label for="General" class="form__select--type">
-          <input type="radio" name="General" id="General">General
+        <label  class="form__select--type">
+          <input type="radio" name="Check" id="General" class="radio">General
           Enquiry</label>
-        <label for="Soporte" class="form__select--type">
-          <input type="radio" name="Soporte" id="Soporte">Support
+        <label class="form__select--type">
+          <input type="radio" name="Check" id="Soporte" class="radio">Support
           Request</label>
-      </div>
-      <span class="tooltip">Please select a query type</span>
+        </div>
+        <span class="tooltip type__error">Please select a query type</span>
     </div>
     <div class="form__column">
       <label for="Mensaje">Message *</label>
-      <textarea name="Mensaje" id="Mensaje"></textarea>
-      <span class="tooltip">This field is required</span>
+      <textarea name="Mensaje" id="Mensaje" class="campo"></textarea>
+      <span class="tooltip mes__error">This field is required</span>
     </div>
 
     <div class="form__cons">
-      <input type="checkbox" name="Consent" id="Consent">
+      <input type="checkbox" name="Consent" id="Consent" >
       <label for="Consent">I consent to being contacted by the team *</label>
-      <span class="tooltip">To submit this form, please consent to being contacted</span>
+      <span class="tooltip conf__error">To submit this form, please consent to being contacted</span>
     </div>
 
-    <button type="submit">Submit</button>
+    <button type="submit" id="Enviar">Submit</button>
   </form>
 
-  <!-- <div id="Alerta">
-    <img src="./assets/images/icon-success-check.svg" alt="">
+  <div id="Alerta">
+    <div>
+      <img src="./assets/images/icon-success-check.svg" alt="">
     <h3>Message Sent!</h3>
-    <p class="alerta__m"> Thanks for completing the form. We'll be in touch soon!
+    </div>
+    <p> Thanks for completing the form. We'll be in touch soon!
     </p>
-  </div> -->
+  </div>
 
 </body>
 

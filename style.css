@@ -46,8 +46,7 @@ h2 {
     font-size: 3rem;
 }
 
-label,
-p {
+label{
     color: hsl(187, 24%, 22%);
     margin-bottom: 0.5rem;
     margin-top: 1.5rem;
@@ -116,21 +115,45 @@ button:hover{
 }
 
 .tooltip {
-    display: none;
     margin-top: 0.5rem;
     color: hsl(0, 66%, 54%);
 }
-
+.nombre__error,
+.apell__error,
+.email__error,
+.type__error,
+.conf__error,
+.mes__error{
+    display: none;
+}
 /* Mensaje */
 #Alerta{
     position: absolute;
     width: 40rem;
     height: 8rem;
     background-color: hsl(187, 24%, 22%);
+    top: -20rem;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    transition: 1s;
+}
+#Alerta.activa{
     top: 3rem;
+
+}
+h3{
+    color: hsl(0, 0%, 100%);
+    margin-left: 1rem;
 }
 
-h3,
-#Alerta p{
+#Alerta > div{
+    display: flex;
+}
+
+#Alerta > p{
+    font-size: 1.4rem;
     color: hsl(0, 0%, 100%);
+    margin-top: 1rem;
 }
