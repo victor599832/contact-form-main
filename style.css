@@ -46,11 +46,12 @@ h2 {
     font-size: 3rem;
 }
 
-label{
+label {
     color: hsl(187, 24%, 22%);
     margin-bottom: 0.5rem;
     margin-top: 1.5rem;
 }
+
 input[type="text"],
 input[type="email"],
 .form__select--type,
@@ -61,8 +62,8 @@ textarea {
 }
 
 input:hover,
-textarea:hover{
-   border: 0.2rem solid hsl(169, 82%, 27%);
+textarea:hover {
+    border: 0.2rem solid hsl(169, 82%, 27%);
 }
 
 input[type="text"]:focus,
@@ -79,12 +80,14 @@ input[type="checkbox"] {
 }
 
 label:has(#General:checked),
-label:has(#Soporte:checked)  {
+label:has(#Soporte:checked) {
     background-color: hsl(148, 38%, 91%);
 }
+
 .form__select--type {
     cursor: pointer;
 }
+
 #Nombre,
 #Apellido,
 .form__select--type {
@@ -105,7 +108,7 @@ button {
     margin-top: 3rem;
 }
 
-button:hover{
+button:hover {
     background-color: hsl(187, 24%, 22%);
 }
 
@@ -118,16 +121,18 @@ button:hover{
     margin-top: 0.5rem;
     color: hsl(0, 66%, 54%);
 }
+
 .nombre__error,
 .apell__error,
 .email__error,
 .type__error,
 .conf__error,
-.mes__error{
+.mes__error {
     display: none;
 }
+
 /* Mensaje */
-#Alerta{
+#Alerta {
     position: absolute;
     width: 40rem;
     height: 8rem;
@@ -139,20 +144,22 @@ button:hover{
     padding: 1.5rem;
     transition: 1s;
 }
-#Alerta.activa{
+
+#Alerta.activa {
     top: 3rem;
 
 }
-h3{
+
+h3 {
     color: hsl(0, 0%, 100%);
     margin-left: 1rem;
 }
 
-#Alerta > div{
+#Alerta>div {
     display: flex;
 }
 
-#Alerta > p{
+#Alerta>p {
     font-size: 1.4rem;
     color: hsl(0, 0%, 100%);
     margin-top: 1rem;
@@ -160,14 +167,44 @@ h3{
 
 /* Media queris */
 /* Celulares */
-@media(min-width: 20rem){
+@media(min-width: 20rem) {
+    body {
+        padding: 2rem;
+    }
+    #Formulario {
+        width: 100%;
+        padding: 2rem;
+    }
 
+    .form__row {
+        flex-direction: column;
+    }
+
+    #Nombre,
+    #Apellido,
+    .form__select--type {
+        width: 100%;
+    }
 }
+
 /* Tablets */
-@media(min-width: 46rem){
+@media(min-width: 46rem) {
+    #Formulario {
+        width: 55rem;
+        min-height: 65rem;
+        padding: 3rem;
+    }
 
+    .form__row {
+        flex-direction: row;
+    }
+
+    #Nombre,
+    #Apellido,
+    .form__select--type {
+        width: 24rem;
+    }
 }
+
 /* Escritorio */
-@media(min-width: 64rem){
-
-}
+@media(min-width: 64rem) {}
