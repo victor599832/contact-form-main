@@ -157,3 +157,17 @@ h3{
     color: hsl(0, 0%, 100%);
     margin-top: 1rem;
 }
+
+/* Media queris */
+/* Celulares */
+@media(min-width: 20rem){
+
+}
+/* Tablets */
+@media(min-width: 46rem){
+
+}
+/* Escritorio */
+@media(min-width: 64rem){
+
+}

@@ -21,41 +21,41 @@
     <div class="form__row">
       <div class="form__column">
         <label for="Nombre">First Name *</label>
-        <input type="text" name="Nombre" id="Nombre" class="campo">
+        <input type="text" name="Nombre" id="Nombre" class="campo" data-error=".nombre__error" data-tipo="Text">
         <span class="tooltip nombre__error">This field is required</span>
       </div>
 
       <div class="form__column">
         <label for="Apellido">Last Name *</label>
-        <input type="text" name="Apellido" id="Apellido" class="campo">
+        <input type="text" name="Apellido" id="Apellido" class="campo" data-error=".apell__error" data-tipo="Text">
         <span class="tooltip apell__error">This field is required</span>
       </div>
     </div>
     <div class="form__column">
       <label for="Email">Email Address *</label>
-      <input type="text" name="Email" id="Email" class="campo">
+      <input type="text" name="Email" id="Email" class="campo" data-error=".email__error" data-tipo="Email">
       <span class="tooltip email__error">Please enter a valid email address</span>
     </div>
     <div class="form__column">
       <label>Query Type *</label>
       <div class="form__row">
         <label  class="form__select--type">
-          <input type="radio" name="Check" id="General" class="radio">General
+          <input type="radio" name="Check" id="General" class="campo" data-error=".type__error" data-tipo="Rad">General
           Enquiry</label>
         <label class="form__select--type">
-          <input type="radio" name="Check" id="Soporte" class="radio">Support
+          <input type="radio" name="Check" id="Soporte" class="campo" data-error=".type__error" data-tipo="Rad">Support
           Request</label>
         </div>
         <span class="tooltip type__error">Please select a query type</span>
     </div>
     <div class="form__column">
       <label for="Mensaje">Message *</label>
-      <textarea name="Mensaje" id="Mensaje" class="campo"></textarea>
+      <textarea name="Mensaje" id="Mensaje" class="campo" data-error=".mes__error" data-tipo="Text"></textarea>
       <span class="tooltip mes__error">This field is required</span>
     </div>
 
     <div class="form__cons">
-      <input type="checkbox" name="Consent" id="Consent" >
+      <input type="checkbox" name="Consent" id="Consent" class="campo" data-error=".conf__error" data-tipo="Check">
       <label for="Consent">I consent to being contacted by the team *</label>
       <span class="tooltip conf__error">To submit this form, please consent to being contacted</span>
     </div>
